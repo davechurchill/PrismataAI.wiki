@@ -25,10 +25,6 @@ I was told this worked but haven't tested it myself
 4. `cd bin`
 5. `./PrismataAI`
 
-With clang11 compiler, macOS Catalina Version 10.15.3
-
-Older versions of clang/g++ on mac do not have C++17 `<filesystem>` support :(
-
 **Windows Instructions:**
 
 1. Download and install Microsoft Visual Studio 2019
