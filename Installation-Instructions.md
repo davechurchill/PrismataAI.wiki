@@ -1,6 +1,6 @@
 ### Prismata AI Installation 
 
-Here you will find step-by-step instructions to install and use the Prismata AI project on Windows, Linux, or Mac. A Visual Studio 2019 project file is provided for Windows users, while a Makefile is provided for Linux/Mac users. If you plan to use the Prismata AI GUI, then you need one additional step of installing SFML, the graphics library used for the GUI. If you don't plan on using the GUI, then you can skip all SFML related steps below.
+Here you will find step-by-step instructions to install and use the Prismata AI project on Windows, Linux, or Mac. The Prismata AI is written entirely in C++17. A Visual Studio 2019 project file is provided for Windows users, while a Makefile is provided for Linux/Mac users. If you plan to use the Prismata AI GUI, then you need one additional step of installing SFML, the graphics library used for the GUI. If you don't plan on using the GUI, then you can skip all SFML related steps below.
 
 **Linux Instructions:**
 
