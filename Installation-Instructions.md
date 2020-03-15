@@ -23,7 +23,7 @@ I was told this worked but haven't tested it myself
 2. `cd PrismataAI`
 3. `make`
 4. `cd bin`
-5. `./PrismataAI`
+5. `./PrismataAIGUI`
 
 **Windows Instructions:**
 
