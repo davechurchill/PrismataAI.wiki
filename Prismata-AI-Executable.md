@@ -1,6 +1,6 @@
 ### Replacing the Prismata AI Executable
 
-The Prismata AI system operates completely separately from the rest of the retail game application, with each copy of the game coming with a separate AI executable that is called from within the client to perform AI decision making. With the release of this project, it is possible for you to create your own AI system, make a new AI executable, and distribute this to others to play against within the official Prismata game client. 
+The Prismata AI system operates completely separately from the rest of the retail game application, with each copy of the game coming with a separate AI executable that is called from within the client to perform AI decision making. With the release of this project, it is possible for you to create your own AI system, make a new AI executable, and distribute this to others to play against within the official Prismata game application. 
 
 ## How the Retail Prismata AI Works
 
