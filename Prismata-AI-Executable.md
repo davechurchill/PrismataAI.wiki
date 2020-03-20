@@ -4,7 +4,7 @@ The Prismata AI system operates completely separately from the rest of the retai
 
 ## How the Retail Prismata AI Works
 
-As the Prismata AI is a standalone executable, it must communicate somehow with the Prismata game client, and this is currently done via standard IO channels. Here is what happens whenever the AI system is called:
+As the Prismata AI is a standalone executable, it must communicate somehow with the Prismata game client, and this is currently done via standard IO channels. Here is what happens whenever the retail Prismata calls the AI executable:
 
 1. The AI executable is run and fed a single string in JSON format via `std::cin`. This string is in JSON format, and contains the following:
     * The `CardLibrary` data, describing all of the `CardType` types in the current game
