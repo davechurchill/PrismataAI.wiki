@@ -48,3 +48,12 @@ This section defines various `GameState` objects which can be loaded to play gam
 
 * `Dominion` states used the base set + N random cards, where N is defined by the `DominionCards` variable. You can also pass in an optional `Seed` variable to seed the randomness of those cards
 * `JSON` states read in a state from a JSON file with a specific format which will be obious once you look at it. You can [see a sample JSON state here](https://github.com/davechurchill/PrismataAI/blob/master/bin/asset/states/JSONState_Example.txt)
+
+***
+
+**"Benchmarks"**
+
+These settings are used by the `Prismata_Testing` project. I could have made them a separate file, but it was convenient to put them all in the same file. There are two main types of tests you can run:
+
+* `PlayerBenchmark` - Used to run many games of one player vs another player, with player names reading from the previous section of the config file's `Players` section. This will produce an html file in the `bin/tests` directory so you can visualize the results. Useful for running many games to make sure your code isn't crashing, or timing to see if changes made any difference in the speed of your code.
+* `Tournament` - Used to run round robin tournaments between many players. You can use the `group` variable to assign an integer to each player. The round robin tournament will be run such that only players within different groups will play against each other. To run a true round robin tournament, give each player a unique integer. The results of the tournament will print in real time to the console every `UpdateIntervalSec` seconds, with detailed results being output to an html file in the `bin/tests` directory.
