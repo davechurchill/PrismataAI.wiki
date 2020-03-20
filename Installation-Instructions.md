@@ -4,7 +4,7 @@ Here you will find step-by-step instructions to install and use the Prismata AI 
 
 I recommend that all first-time users of this project use the Prismata AI GUI to get familiar with how it operates - it is also a useful debugging tool for experienced developers as it lets you interact with the game engine and AI system in real-time. If you plan to use the GUI, then you need one additional step of installing the SFML graphics library. If you don't plan on using the GUI, then you can skip all SFML related steps below. 
 
-A precompiled Windows 10 version of the GUI is available for download here: PrismataAI.zip (9mb)
+A precompiled Windows 10 version of the GUI is available for download here: [PrismataAI.zip](http://www.cs.mun.ca/~dchurchill/prismata/PrismataAI.zip) (9mb)
 
 **Linux Instructions:**
 
