@@ -17,6 +17,8 @@ I recommend that all first-time users of this project use the Prismata AI GUI to
 5. Change directory to the bin folder `cd bin`
 6. Run the PrismataAI GUI program by typing `./PrismataAI_GUI`
 
+Note: You MUST run the executable files from the `bin` directory, because it reads the configuration files with a relative path, assuming that the `bin` is the cwd
+
 **Mac Instructions**
 
 I was told this worked but haven't tested it myself
