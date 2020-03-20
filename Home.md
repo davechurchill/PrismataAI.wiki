@@ -10,7 +10,7 @@ Here you can find information on how to set up and use the Prismata AI project. 
 * [How to use the AI configuration file](AI-Config-File)
 * [How to contribute to the project](Pull-Requests)
 
-In this repo you will find the following sub-projects:
+In this repo you will find the following sub-projects. Makefile and Visual Studio project files are provided to build these separate projects for you.
 
 * **Prismata_Engine**: C++ engine for the Prismata game rules, which allows complete simulation of Prismata games
 * **Prismata_AI**: The AI code used in the retail version of Prismata (see below for details)
