@@ -22,3 +22,16 @@ As the Prismata AI is a standalone executable, it must communicate somehow with 
 The above system uses the AI Parameters [configuration file](AI-Config-File) to specify which type of Player should be run to perform the decision making logic. When you choose an AI difficulty in the official Prismata client, this player name is stored. When the AI is called, the AI executable parses that player name and does the appropriate logic. Unfortunately since the Prismata client sends the configuration file to the executable, you are not able to simply modify that file, you can only read it. You can however make whatever changes you want to the parameters manually after reading the configuration into your AI system.
 
 This all sounds quite complicated, and it is, but it was necessary in order to give designers the ability to modify the modular AI system as they see fit, without exposing those modifications to the general public, and possibly wreaking havoc on early versions of the AI system. 
+
+The good news for you is that you can bypass all of this by just ignoring the AI config file completely, and returning whatever AI move you want! However if you do want to make use of the AI configuration file, you can do so by reading the sample config file provided for you with this repo. 
+
+## Making Your Own AI Executable
+
+The simplest possible way to make your own AI system is to modify the sample code that I have provided for you in XXX. This code shows the necessary steps for performing the logic required to return a move to the client:
+
+1. Read the JSON input and initialize the AI engine CardType data
+2. Read the JSON input and construct the GameState object for which you will decide a move
+3. Iterate the `GameState` legal `Action`s and decide which to perform
+4. Construct a `Move` object consisting of the sequence of `Action`s to perform
+5. Convert the `Move` object into the required JSON syntax for the Prismata game client
+6. Output the JSON syntax to `std::cout` to be captured by the Prismata game client
