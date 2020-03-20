@@ -12,9 +12,9 @@ I recommend that all first-time users of this project use the Prismata AI GUI to
     * `git clone https://github.com/davechurchill/PrismataAI.git`
 2. Navigate to the root directory of the PrismataAI project
 3. Type `make` to use the included `Makefile` to compile PrismataAIGUI by default
-4. This will place the executable `PrismataAIGUI` inside the `bin` folder
+4. This will place the executable `PrismataAI_GUI` inside the `bin` folder
 5. Change directory to the bin folder `cd bin`
-6. Run the PrismataAI GUI program by typing `./PrismataAIGUI`
+6. Run the PrismataAI GUI program by typing `./PrismataAI_GUI`
 
 **Mac Instructions**
 
@@ -23,7 +23,7 @@ I was told this worked but haven't tested it myself
 2. `cd PrismataAI`
 3. `make`
 4. `cd bin`
-5. `./PrismataAIGUI`
+5. `./PrismataAI_GUI`
 
 **Windows Instructions:**
 
