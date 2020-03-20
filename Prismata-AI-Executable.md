@@ -11,7 +11,7 @@ As the Prismata AI is a standalone executable, it must communicate somehow with 
     * The `AIParameters` configuration file, describing the custom AI parameters used by the client
     * The `GameState` description, detailing the current game state for the AI to decide a move
 2. The AI executable calls `AITools::InitializeAIAndGetAIMove(str)` which reads the input string, and
-    1. Calls `AITools::InitializeAI(str)` to initialize the CardType data library so the engine can function
+    1. Calls `AITools::InitializeAI(str)` to initialize the CardType data library 
     2. Calls `Prismata::InitFromMergedDeckJSON(json)` to initialize CardType data values
     3. Calls `AIParameters::Instance().parseJSONValue(json)` to initialize the AI parameters
     4. Calls `AITools::GetAIMove(str)` which constructs the game state and returns the AI move
