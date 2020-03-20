@@ -1,4 +1,4 @@
-### Prismata AI Installation 
+### Prismata AI Compilation Instructions
 
 Here you will find step-by-step instructions to install and use the Prismata AI project on Windows, Linux, or Mac. The Prismata AI is written entirely in C++17. A Visual Studio 2019 project file is provided for Windows users, while a Makefile is provided for Linux/Mac users. 
 
