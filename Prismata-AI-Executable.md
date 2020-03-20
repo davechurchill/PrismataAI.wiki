@@ -9,7 +9,7 @@ As the Prismata AI is a standalone executable, it must communicate somehow with 
 1. The AI executable is run and fed a single string in JSON format via `std::cin`. This string is in JSON format, and contains the following:
     * The `CardLibrary` data, describing all of the `CardType` types in the current game
     * The `AIParameters` configuration file, describing the custom AI parameters used by the client
-    * The `GameState` description, detailing the current game state that the AI must decide a move for
+    * The `GameState` description, detailing the current game state for the AI to decide a move
 2. The AI executable calls `AITools::InitializeAIAndGetAIMove(str)` which reads the input string, and
     1. Calls `AITools::InitializeAI(str)` to initialize the CardType data library so the engine can function
     2. Calls `Prismata::InitFromMergedDeckJSON(json)` to initialize CardType data values
