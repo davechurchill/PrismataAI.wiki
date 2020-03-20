@@ -25,6 +25,10 @@ This all sounds quite complicated, and it is, but it was necessary in order to g
 
 The good news for you is that you can bypass all of this by just ignoring the AI config file completely, and returning whatever AI move you want! However if you do want to make use of the AI configuration file, you can do so by reading the sample config file provided for you with this repo. 
 
+## Modifying the Current AI Executable
+
+Any changes / improvements you make to existing AI Player classes / Partial Player classes / Algorithms will automatically be compiled into the standalone AI executable when you compile it. This is the easiest way to create your own AI modifications, but you will have to work only within the existing classes.
+
 ## Making Your Own AI Executable
 
 The simplest possible way to make your own AI system is to modify the sample code that I have provided for you in [ExampleAI.cpp](https://github.com/davechurchill/PrismataAI/blob/master/source/standalone/ExampleAI.cpp). This code shows the necessary steps for performing the logic required to return a move to the client:
