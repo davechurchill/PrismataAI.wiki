@@ -1,6 +1,6 @@
 ### Prismata AI GUI
 
-The Prismata AI GUI is written in C++/SFML, and should run on Windows, Mac, or Linux, as long as the SFML library is installed. When the GUI is started, it will parse the AI configuration file and load all of the `States` defined within it. You can then select which state to load as the starting state for your GUI game. You can then use the GUI to play an offline game against yourself (controlling both sides) or against an AI player of your choosing.
+The Prismata AI GUI is written in C++/SFML, and should run on Windows, Mac, or Linux, as long as the SFML library is installed. When the GUI is started, it will parse the AI configuration file and load all of the `States` defined within it. You can then select which state to load as the starting state for your GUI game. You can then use the GUI to play an offline game against yourself (controlling both sides) or against an AI player of your choosing. I tried my best to make the GUI look nice enough, but it is not nearly as polished as the real game - feel free to make improvements and send pull requests. Not all unit art is currently included in the GitHub repo.
 
 The GUI should be intuitive to any Prismata player, however some things are slightly different. The controls are listed in the bottom-left of the GUI, but here they are again:
 
