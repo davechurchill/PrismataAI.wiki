@@ -7,6 +7,7 @@ The GUI should be intuitive to any Prismata player, however some things are slig
 * `Enter` - Brings up the AI Menu, in which you can move up/down to select an AI player to perform the remainder of the current turn in the GUI. Pressing Enter for a 2nd time carries out the move. If the player takes a long time to think, it will pause the GUI while it is thinking and then carry out the entire turn move, one action every 200ms. You cannot interact with the GUI while the AI is thinking, or while it is carrying out its actions.
 * `ESC` - Exits to the State selection menu, or quits the game if on that menu
 * `TAB` - Switches between base set / random unit buy pane
+* `Shift` - Shift clicking works for the mouse as well as purchasing, but NOT for target ability units
 * `Q` - Activates all drones (does not do auto-defense like the full game)
 * `Z` - Undo action. The GUI stores a history of all game states, so this just pops the last one off the stack
 * `X` - Toggles the showing of the maximum attack / defense potentials of each player
