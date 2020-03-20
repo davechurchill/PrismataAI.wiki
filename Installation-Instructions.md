@@ -27,7 +27,7 @@ I was told this worked but haven't tested it myself
 
 **Windows Instructions:**
 
-1. Download and install Microsoft Visual Studio 2019
+1. Download and install [Microsoft Visual Studio 2019](https://visualstudio.microsoft.com/downloads/)
 2. Download the [32-bit version of SFML](https://www.sfml-dev.org/download.php)
 3. Extract SFML to a folder on your computer 
 4. Clone the PrismataAI repo or download the zip file and extract it to a folder
