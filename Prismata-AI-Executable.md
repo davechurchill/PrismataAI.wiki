@@ -35,3 +35,5 @@ The simplest possible way to make your own AI system is to modify the sample cod
 4. Construct a `Move` object consisting of the sequence of `Action`s to perform
 5. Convert the `Move` object into the required JSON syntax for the Prismata game client
 6. Output the JSON syntax to `std::cout` to be captured by the Prismata game client
+
+The caveat for following this example is that you are no longer reading the AI config file, so this AI move will be performed no matter which AI difficult was selected in the game client. Also, the rest of the game client AI usage (missions, etc) may not function properly.
