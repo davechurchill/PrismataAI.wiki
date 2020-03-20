@@ -2,6 +2,8 @@
 
 The Prismata AI system has a [configuration file](https://github.com/davechurchill/PrismataAI/blob/master/bin/asset/config/config.txt) in which the parameters of most AI-related classes are defined. This file is written in JSON format, with major JSON objects denoting parameters of specific classes. The config file is parsed by the `AIParameters` singleton class, which stores all parameters for easy retrieval in the AI system. Here is a brief overview of the config file.
 
+Note: The AI config file is not required for you to write your own AI system, but it is required if you want to use the existing AI system code / GUI.
+
 ***
 
 **"Opening Books"**
