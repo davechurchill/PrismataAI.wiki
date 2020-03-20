@@ -12,7 +12,7 @@ I recommend that all first-time users of this project use the Prismata AI GUI to
     * `git clone https://github.com/davechurchill/PrismataAI.git`
 2. Navigate to the root directory of the PrismataAI project
 3. Type `make` to use the included `Makefile` to compile PrismataAIGUI by default
-    * Note: running `make -j 8` will compile with up to 8 cores, much faster
+    * Note: running `make -j 8` will compile with up to 8 cores, will be much faster
 4. This will place the executable `PrismataAI_GUI` inside the `bin` folder
 5. Change directory to the bin folder `cd bin`
 6. Run the PrismataAI GUI program by typing `./PrismataAI_GUI`
