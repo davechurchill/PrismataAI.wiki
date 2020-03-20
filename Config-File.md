@@ -46,7 +46,7 @@ This section defines the parameters for the top level `Player` classes. Each Pla
 
 This section defines various `GameState` objects which can be loaded to play games from various predefined states. There are two different types of state you can define. 
 
-* `Dominion` states used the base set + N random cards, where N is defined by the `DominionCards` variable. You can also pass in an optional `Seed` variable to seed the randomness of those cards
+* `Dominion` states used the base set + N random cards, where N is defined by the `DominionCards` variable. 
 * `JSON` states read in a state from a JSON file with a specific format which will be obious once you look at it. You can [see a sample JSON state here](https://github.com/davechurchill/PrismataAI/blob/master/bin/asset/states/JSONState_Example.txt)
 
 ***
