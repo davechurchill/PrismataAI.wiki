@@ -1,3 +1,8 @@
+`[Playing Your Cards Right: The Hierarchical Portfolio Search AI of Prismata](https://youtu.be/sQSL9j7W7uA) 2017
+David Churchill
+GDC 2017, AI Summit Presentation
+`
+
 * [Playing Your Cards Right: The Hierarchical Portfolio Search AI of Prismata](https://youtu.be/sQSL9j7W7uA) 2017
 
   David Churchill
