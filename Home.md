@@ -1,8 +1,6 @@
 # Prismata AI Wiki
 
-Here you can find information on how to set up and use the Prismata AI project. 
-
-Please refer to the right-hand menu of pages. This Wiki is currently under construction!
+Here you can find information on how to set up and use the Prismata AI project. Please refer to the menu on the right side of the Wiki for quick navigation.
 
 * [View Prismata AI Publications / Architecture Video](Publications)
 * [How to install / run the Prismata AI](Installation-Instructions)
