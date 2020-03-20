@@ -27,7 +27,7 @@ The good news for you is that you can bypass all of this by just ignoring the AI
 
 ## Making Your Own AI Executable
 
-The simplest possible way to make your own AI system is to modify the sample code that I have provided for you in XXX. This code shows the necessary steps for performing the logic required to return a move to the client:
+The simplest possible way to make your own AI system is to modify the sample code that I have provided for you in [ExampleAI.cpp](https://github.com/davechurchill/PrismataAI/blob/master/source/standalone/ExampleAI.cpp). This code shows the necessary steps for performing the logic required to return a move to the client:
 
 1. Read the JSON input and initialize the AI engine CardType data
 2. Read the JSON input and construct the GameState object for which you will decide a move
