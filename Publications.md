@@ -1,3 +1,5 @@
+The Prismata AI system has been the subject of a few publications listed below, including a Best Paper Award at AIIDE 2015, and a presentation at the AI Summit of GDC 2017. These will explain the overall architecture of the Prismata AI so that you can make sense of the many classes in the code base. I recommend reading these first before delving into the code base.
+
 * [Playing Your Cards Right: The Hierarchical Portfolio Search AI of Prismata](https://youtu.be/sQSL9j7W7uA) [2017]
 
   David Churchill
