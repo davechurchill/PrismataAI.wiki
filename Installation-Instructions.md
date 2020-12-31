@@ -8,8 +8,8 @@ A precompiled Windows 10 version of the GUI is available for download here: [Pri
 
 **Linux Instructions:**
 
-0. Install `g++` and `sfml` on your system
-    * ubuntu: `sudo apt-get install g++ libsfml-dev`
+0. Install `g++`, `sfml`, and `make` on your system
+    * ubuntu: `sudo apt-get install g++ libsfml-dev build-essential`
 1. Clone this repo or download the zip file and extract it
     * `git clone https://github.com/davechurchill/PrismataAI.git`
 2. Navigate to the root directory of the PrismataAI project
