@@ -30,6 +30,8 @@ I was told this worked but haven't tested it myself
 4. `cd bin`
 5. `./PrismataAI_GUI`
 
+Note: You can use any text editor to edit and save the source code files on a Mac, you do not *need* xcode. I do not have instructions for setting this up to work with xcode, but if you send them to me I will add them here.
+
 **Windows Instructions:**
 
 1. Download and install [Microsoft Visual Studio 2019](https://visualstudio.microsoft.com/downloads/)
